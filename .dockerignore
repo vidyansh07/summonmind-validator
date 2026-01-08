@@ -1,0 +1,22 @@
+# Docker ignore file
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+*.log
+.git/
+.gitignore
+*.md
+samples/
+test_assignment.py
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
