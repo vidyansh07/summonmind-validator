@@ -1,0 +1,13 @@
+{
+  "schema": {
+    "fieldA": "string",
+    "fieldB": "string",
+    "fieldC": "string"
+  },
+  "data": {
+    "fieldA": "{{fieldB}}",
+    "fieldB": "{{fieldC}}",
+    "fieldC": "{{fieldA}}"
+  },
+  "rules": []
+}

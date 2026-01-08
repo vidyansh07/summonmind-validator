@@ -1,0 +1,38 @@
+{
+  "schema": {
+    "username": "string",
+    "email": "string",
+    "age": "number",
+    "score": "number",
+    "isPremium": "boolean"
+  },
+  "data": {
+    "username": "johndoe123",
+    "email": "john@example.com",
+    "age": 28,
+    "score": 85,
+    "isPremium": true
+  },
+  "rules": [
+    {
+      "field": "age",
+      "condition": "value >= 18 and value <= 120",
+      "message": "Age must be between 18 and 120"
+    },
+    {
+      "field": "score",
+      "condition": "value >= 0 and value <= 100",
+      "message": "Score must be between 0 and 100"
+    },
+    {
+      "field": "email",
+      "condition": "'@' in value and '.' in value",
+      "message": "Email must contain @ and ."
+    },
+    {
+      "field": "username",
+      "condition": "len(value) >= 5",
+      "message": "Username must be at least 5 characters"
+    }
+  ]
+}

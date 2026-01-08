@@ -1,0 +1,30 @@
+{
+  "schema": {
+    "firstName": "string",
+    "lastName": "string",
+    "age": "number",
+    "isActive": "boolean",
+    "fullName": "string",
+    "greeting": "string"
+  },
+  "data": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "age": 25,
+    "isActive": true,
+    "fullName": "{{firstName}} {{lastName}}",
+    "greeting": "Hello, {{fullName}}!"
+  },
+  "rules": [
+    {
+      "field": "age",
+      "condition": "value >= 18",
+      "message": "Must be 18 or older"
+    },
+    {
+      "field": "age",
+      "condition": "value <= 100",
+      "message": "Age must be realistic"
+    }
+  ]
+}

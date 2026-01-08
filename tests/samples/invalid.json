@@ -1,0 +1,21 @@
+{
+  "schema": {
+    "firstName": "string",
+    "lastName": "string",
+    "age": "number",
+    "email": "string"
+  },
+  "data": {
+    "firstName": "Jane",
+    "lastName": "Smith",
+    "age": "not-a-number",
+    "email": "jane.smith@example.com"
+  },
+  "rules": [
+    {
+      "field": "age",
+      "condition": "value >= 18",
+      "message": "Must be 18 or older"
+    }
+  ]
+}
